@@ -5,7 +5,7 @@ This is the classic industrial engineering problem. We can make three products, 
 ## How to run it
 
 ```
-pip install pulp
+pip install "pulp>=2.8,<4"
 python optimize_mix.py
 ```
 

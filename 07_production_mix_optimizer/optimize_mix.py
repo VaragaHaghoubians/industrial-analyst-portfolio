@@ -1,13 +1,13 @@
 # Project 07 - Production mix optimizer (linear programming)
 # Classic industrial engineering question: we can make 3 products, but machine
 # time and raw material are limited. How many of each should we make to earn
-# the most profit? I solve it with PuLP (pip install pulp).
+# the most profit? I solve it with PuLP (pip install "pulp>=2.8,<4").
 # This is the same maths I learned in my IE degree, now in Python.
 
 try:
     import pulp
 except ImportError:
-    print("Please run: pip install pulp")
+    print('Please run: pip install "pulp>=2.8,<4"')
     raise
 
 # ---------- step 1: the data (per ONE unit of each product) ----------
